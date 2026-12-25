@@ -1,0 +1,1004 @@
+[
+ {
+  "screen": "desktop",
+  "check": "initial load",
+  "pass": true,
+  "detail": "ready in 3.1 s, 0.84 MB transferred"
+ },
+ {
+  "screen": "desktop",
+  "check": "top: scroll drives the scene",
+  "pass": true,
+  "detail": "5 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "top: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "collections: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "collections: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "marble: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "marble: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "spaces: scroll drives the scene",
+  "pass": true,
+  "detail": "4 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "spaces: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "why: scroll drives the scene",
+  "pass": true,
+  "detail": "7 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "why: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "journey: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "journey: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "projects: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "projects: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "contact: scroll drives the scene",
+  "pass": true,
+  "detail": "7 distinct states over 8 stops"
+ },
+ {
+  "screen": "desktop",
+  "check": "contact: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "desktop",
+  "check": "no horizontal overflow",
+  "pass": true,
+  "detail": "0px"
+ },
+ {
+  "screen": "desktop",
+  "check": "top: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.00 of 255"
+ },
+ {
+  "screen": "desktop",
+  "check": "spaces: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.12 of 255"
+ },
+ {
+  "screen": "desktop",
+  "check": "WebGL scenes present",
+  "pass": true,
+  "detail": "6 canvases (3 WebGL, 3 film)"
+ },
+ {
+  "screen": "desktop",
+  "check": "every image loads",
+  "pass": true,
+  "detail": "28 images "
+ },
+ {
+  "screen": "desktop",
+  "check": "every visible image has an alt attribute",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "navigation to collections",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "navigation to marble",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "navigation to spaces",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "navigation to journey",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "navigation to projects",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "\"Request a Quote\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "\"Visit Our Showroom\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "\"Contact Us\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "empty form is refused",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "completed form shows the enquiry",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "Explore opens the collection",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "finish switch responds",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "stone index scrolls to the stone",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "desktop",
+  "check": "mouse wheel scrolls down and back",
+  "pass": true,
+  "detail": "19488 to 20913 to 19488"
+ },
+ {
+  "screen": "desktop",
+  "check": "no console errors or failed requests",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "initial load",
+  "pass": true,
+  "detail": "ready in 2.8 s, 0.84 MB transferred"
+ },
+ {
+  "screen": "laptop",
+  "check": "top: scroll drives the scene",
+  "pass": true,
+  "detail": "5 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "top: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "collections: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "collections: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "marble: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "marble: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "spaces: scroll drives the scene",
+  "pass": true,
+  "detail": "4 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "spaces: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "why: scroll drives the scene",
+  "pass": true,
+  "detail": "7 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "why: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "journey: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "journey: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "projects: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "projects: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "contact: scroll drives the scene",
+  "pass": true,
+  "detail": "7 distinct states over 8 stops"
+ },
+ {
+  "screen": "laptop",
+  "check": "contact: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "laptop",
+  "check": "no horizontal overflow",
+  "pass": true,
+  "detail": "0px"
+ },
+ {
+  "screen": "laptop",
+  "check": "top: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.00 of 255"
+ },
+ {
+  "screen": "laptop",
+  "check": "spaces: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.25 of 255"
+ },
+ {
+  "screen": "laptop",
+  "check": "WebGL scenes present",
+  "pass": true,
+  "detail": "6 canvases (3 WebGL, 3 film)"
+ },
+ {
+  "screen": "laptop",
+  "check": "every image loads",
+  "pass": true,
+  "detail": "28 images "
+ },
+ {
+  "screen": "laptop",
+  "check": "every visible image has an alt attribute",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "navigation to collections",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "navigation to marble",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "navigation to spaces",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "navigation to journey",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "navigation to projects",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "\"Request a Quote\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "\"Visit Our Showroom\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "\"Contact Us\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "empty form is refused",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "completed form shows the enquiry",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "Explore opens the collection",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "finish switch responds",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "stone index scrolls to the stone",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop",
+  "check": "mouse wheel scrolls down and back",
+  "pass": true,
+  "detail": "14071 to 15496 to 14071"
+ },
+ {
+  "screen": "laptop",
+  "check": "no console errors or failed requests",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "initial load",
+  "pass": true,
+  "detail": "ready in 2.7 s, 0.30 MB transferred"
+ },
+ {
+  "screen": "tablet",
+  "check": "top: scroll drives the scene",
+  "pass": true,
+  "detail": "5 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "top: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "collections: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "collections: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "marble: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "marble: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "spaces: scroll drives the scene",
+  "pass": true,
+  "detail": "4 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "spaces: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "why: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "why: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "journey: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "journey: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "projects: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "projects: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "contact: scroll drives the scene",
+  "pass": true,
+  "detail": "4 distinct states over 8 stops"
+ },
+ {
+  "screen": "tablet",
+  "check": "contact: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "tablet",
+  "check": "no horizontal overflow",
+  "pass": true,
+  "detail": "0px"
+ },
+ {
+  "screen": "tablet",
+  "check": "top: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.00 of 255"
+ },
+ {
+  "screen": "tablet",
+  "check": "spaces: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.04 of 255"
+ },
+ {
+  "screen": "tablet",
+  "check": "WebGL scenes present",
+  "pass": true,
+  "detail": "6 canvases (3 WebGL, 3 film)"
+ },
+ {
+  "screen": "tablet",
+  "check": "every image loads",
+  "pass": true,
+  "detail": "28 images "
+ },
+ {
+  "screen": "tablet",
+  "check": "every visible image has an alt attribute",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "navigation to collections",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "navigation to marble",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "navigation to spaces",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "navigation to journey",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "navigation to projects",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "\"Request a Quote\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "\"Visit Our Showroom\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "\"Contact Us\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "empty form is refused",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "completed form shows the enquiry",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "Explore opens the collection",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "finish switch responds",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "stone index scrolls to the stone",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "tablet",
+  "check": "no console errors or failed requests",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "initial load",
+  "pass": true,
+  "detail": "ready in 2.5 s, 0.30 MB transferred"
+ },
+ {
+  "screen": "mobile",
+  "check": "top: scroll drives the scene",
+  "pass": true,
+  "detail": "5 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "top: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "collections: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "collections: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "marble: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "marble: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "spaces: scroll drives the scene",
+  "pass": true,
+  "detail": "4 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "spaces: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "why: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "why: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "journey: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "journey: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "projects: scroll drives the scene",
+  "pass": true,
+  "detail": "8 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "projects: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "contact: scroll drives the scene",
+  "pass": true,
+  "detail": "5 distinct states over 8 stops"
+ },
+ {
+  "screen": "mobile",
+  "check": "contact: reverse scroll retraces it",
+  "pass": true,
+  "detail": "8 of 8 stops identical"
+ },
+ {
+  "screen": "mobile",
+  "check": "no horizontal overflow",
+  "pass": true,
+  "detail": "0px"
+ },
+ {
+  "screen": "mobile",
+  "check": "top: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.00 of 255"
+ },
+ {
+  "screen": "mobile",
+  "check": "spaces: same picture after scrolling away and back",
+  "pass": true,
+  "detail": "mean difference 0.15 of 255"
+ },
+ {
+  "screen": "mobile",
+  "check": "WebGL scenes present",
+  "pass": true,
+  "detail": "6 canvases (3 WebGL, 3 film)"
+ },
+ {
+  "screen": "mobile",
+  "check": "every image loads",
+  "pass": true,
+  "detail": "28 images "
+ },
+ {
+  "screen": "mobile",
+  "check": "every visible image has an alt attribute",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "navigation to collections",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "navigation to marble",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "navigation to spaces",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "navigation to journey",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "navigation to projects",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "\"Request a Quote\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "\"Visit Our Showroom\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "\"Contact Us\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "empty form is refused",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "completed form shows the enquiry",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "Explore opens the collection",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "finish switch responds",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "stone index scrolls to the stone",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "mobile",
+  "check": "no console errors or failed requests",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "initial load",
+  "pass": true,
+  "detail": "ready in 0.4 s, 1.06 MB transferred"
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "no horizontal overflow",
+  "pass": true,
+  "detail": "0px"
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "no canvas scenes, still versions shown",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "all six stones and four rooms readable",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "every image loads",
+  "pass": true,
+  "detail": "43 images "
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "every visible image has an alt attribute",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "navigation to collections",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "navigation to marble",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "navigation to spaces",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "navigation to journey",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "navigation to projects",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "\"Request a Quote\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "\"Visit Our Showroom\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "\"Contact Us\" opens its form",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "empty form is refused",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "completed form shows the enquiry",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "screen": "laptop, reduced motion",
+  "check": "no console errors or failed requests",
+  "pass": true,
+  "detail": ""
+ }
+]

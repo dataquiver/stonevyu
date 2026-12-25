@@ -1,0 +1,245 @@
+:root {
+  --charcoal: #171512;
+  --warm-black: #211e1a;
+  --marble: #f4f0e9;
+  --champagne: #c6a477;
+  --beige: #d8c5aa;
+  --gold: #b69a70;
+  --stone-text: #5b5348;
+
+  --serif: 'Marcellus', 'Times New Roman', serif;
+  --sans: 'Instrument Sans Variable', system-ui, sans-serif;
+
+  --h1: clamp(2.7rem, 6.1vw, 6rem);
+  --h2: clamp(2.3rem, 5vw, 5rem);
+  --h3: clamp(1.6rem, 2.6vw, 2.5rem);
+  --gutter: clamp(1.25rem, 4.2vw, 4.5rem);
+  --ease: cubic-bezier(0.19, 1, 0.22, 1);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--charcoal);
+  color: var(--marble);
+  -webkit-text-size-adjust: 100%;
+  scrollbar-color: var(--gold) var(--charcoal);
+}
+
+html.is-locked {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  font: 400 1.0625rem/1.55 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--champagne);
+  color: var(--charcoal);
+}
+
+:focus-visible {
+  outline: 2px solid var(--champagne);
+  outline-offset: 4px;
+}
+
+[data-tone='light'] :focus-visible {
+  outline-color: var(--charcoal);
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: var(--h2);
+}
+
+h3 {
+  font-size: var(--h3);
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+picture {
+  display: block;
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* A full-screen stage that stays put while its tall section scrolls by. */
+.pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+/* One line of display type that rises out of its own edge. */
+.line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+
+.line > span {
+  display: block;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3.25rem;
+  padding: 0.7rem 1.7rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: var(--marble);
+  color: var(--charcoal);
+  font-weight: 500;
+  white-space: nowrap;
+  transition:
+    background-color 0.3s var(--ease),
+    color 0.3s var(--ease),
+    border-color 0.3s var(--ease),
+    transform 0.16s ease-out;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button--dark {
+  background: var(--charcoal);
+  color: var(--marble);
+}
+
+.button--line {
+  border-color: rgb(244 240 233 / 0.45);
+  background: transparent;
+  color: var(--marble);
+}
+
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+}
+
+.text-button svg {
+  transition: transform 0.3s var(--ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .button:hover {
+    background: var(--champagne);
+    color: var(--charcoal);
+    border-color: transparent;
+  }
+
+  .text-button:hover svg {
+    transform: translate(3px, -3px);
+  }
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--marble);
+  color: var(--charcoal);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}
